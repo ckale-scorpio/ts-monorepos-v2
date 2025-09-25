@@ -1,0 +1,15 @@
+{
+    "extends": "../../tsconfig.json",
+    "include": ["src"],
+    "compilerOptions": {
+        "outDir": "./dist",
+        "noEmit": false,
+        "rootDir": "./src",
+        "declaration": true,
+        "composite": true
+    },
+    "references": [
+        { "path": "../models/tsconfig.build.json" }
+    ]
+
+}
